@@ -1,0 +1,15 @@
+*.csv
+*.zip
+*.npy
+*.npz
+*.json
+*.pdf
+*.safetensors
+bge/
+nli/
+qwen/
+.venv/
+.env*
+__pycache__/
+.ruff_cache/
+.DS_Store
